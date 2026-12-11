@@ -50,3 +50,23 @@ A documented runnable workflow, automated tests, a reproducible case study and a
 Paulo Ernesto Marchezi, PhD — [scientific computing portfolio](https://github.com/pauloernestom).
 
 See the repository LICENSE for licensing terms.
+
+## Version 0.1.0
+
+ASE and pymatgen toolkit for ideal cubic inorganic ABX3 perovskites, diagonal supercells, vacancies, substitutions, interstitials, symmetry analysis and CIF export.
+
+```bash
+python -m pip install -e ".[dev]"
+pytest -v
+```
+
+```python
+from crystal_engineering import *
+a = cubic_perovskite("Cs", "Pb", "I", 6.3)
+s = supercell(a, (2,2,2))
+v = vacancy(s, sites(s,"I")[0])
+export_cif(v, "outputs/vacancy.cif")
+print(symmetry(a))
+```
+
+Notebooks: 01_perovskite_structures and 02_supercells_and_defects. CI runs pytest and notebooks. Lattice constants are illustrative; structures are unrelaxed, not predictions of phase stability. Defects have no assigned electronic charge state. Molecular cations, formation energies and octahedral tilts are outside this release. CIFs use explicit sites; indices are zero-based. Generated files stay local.
