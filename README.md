@@ -1,6 +1,6 @@
 # Crystal Structure Engineering
 
-> **Status: v0.1.0 implemented; runtime validation pending.**
+> **Status: v0.1.0 implemented; automated runtime checks passed on Python 3.10 and 3.12.**
 
 ## Objective
 
@@ -70,3 +70,7 @@ print(symmetry(a))
 ```
 
 Notebooks: 01_perovskite_structures and 02_supercells_and_defects. CI runs pytest and notebooks. Lattice constants are illustrative; structures are unrelaxed, not predictions of phase stability. Defects have no assigned electronic charge state. Molecular cations, formation energies and octahedral tilts are outside this release. CIFs use explicit sites; indices are zero-based. Generated files stay local.
+
+## Runtime verification
+
+[GitHub Actions run #6](https://github.com/pauloernestom/crystal-structure-engineering/actions/runs/48787463301) completed successfully for commit `b59b5a24db3971606652c924aa7db1428293406a` on Python 3.10 and 3.12. Dependency installation, pytest and execution of both notebooks succeeded in both environments. These are software and idealized geometric validation checks, not experimental or energetic validation.
