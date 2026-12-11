@@ -1,6 +1,6 @@
 # Crystal Structure Engineering
 
-> **Status: planned / documentation only.** No implementation or validated results are claimed yet.
+> **Status: v0.1.0 implemented; runtime validation pending.**
 
 ## Objective
 
@@ -14,11 +14,11 @@ ASE, pymatgen, NumPy.
 
 Ideal cubic CsPbI3 as a geometric reference, not a claim of room-temperature phase stability.
 
-## Development roadmap
+## Development roadmap (implementation status)
 
-- [ ] **M1:** Generate and export CIF structures.
-- [ ] **M2:** construct supercells.
-- [ ] **M3:** introduce vacancies and substitutions with explicit stoichiometry.
+- [x] **M1:** Generate and export CIF structures.
+- [x] **M2:** construct supercells.
+- [x] **M3:** introduce vacancies and substitutions with explicit stoichiometry.
 - [ ] **M4:** generate surfaces and document termination.
 - [ ] **M5:** compute structural descriptors and symmetry.
 
@@ -39,7 +39,7 @@ docs/         # methodology and validation notes
 
 ## Reproducibility
 
-The first implementation milestone will establish installation instructions, dependency versions, example inputs and test commands. Notebooks will support VS Code/Jupyter. Record units, random seeds where applicable, numerical settings and data provenance. Do not commit credentials, confidential research data or large generated outputs.
+The first implementation provides installation instructions, minimum dependency versions, example inputs and test commands. Notebooks will support VS Code/Jupyter. Record units, random seeds where applicable, numerical settings and data provenance. Do not commit credentials, confidential research data or large generated outputs.
 
 ## Planned deliverables
 
